@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pandas
+openpyxl
+python-dateutil
+openai
+price-parser
+babel
+yfinance
+postal
+pycountry
